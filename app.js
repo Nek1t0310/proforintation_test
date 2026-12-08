@@ -67,343 +67,179 @@ const QUIZ_DATA = {
     },
     "questions": {
         "Q1": {
-            "text": "Тобі подобається розбиратися, як працюють комп’ютерні програми, сайти чи ігри «зсередини», і ти готовий(а) годинами шукати помилку в логіці чи коді?",
+            "text": "Тобі легше даються точні науки, логічні задачі та робота з інформацією (математика, інформатика, таблиці), ніж гуманітарні предмети та творчість?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "F2"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q2"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q17"
-                }
+                "yes": { "type": "question", "target": "Q2" },
+                "no": { "type": "question", "target": "Q3" },
+                "undecided": { "type": "question", "target": "Q4" }
             }
         },
         "Q2": {
-            "text": "Ти легко знаходиш спільну мову з людьми та відчуваєш внутрішню потребу допомагати іншим, навчати або тренувати?",
+            "text": "Тобі комфортніше працювати за комп'ютером зі складними системами чи даними наодинці, ніж постійно спілкуватися з клієнтами чи командою?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q5"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q3"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q20"
-                }
+                "yes": { "type": "question", "target": "Q5" },
+                "no": { "type": "question", "target": "Q6" },
+                "undecided": { "type": "question", "target": "Q6" }
             }
         },
         "Q3": {
-            "text": "Тобі цікаво, як заробляють гроші, будують компанії, керують бюджетом та організовують роботу команди?",
+            "text": "Ти отримуєш енергію від активного спілкування, роботи в колективі та взаємодії з людьми?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q9"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q4"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q19"
-                }
+                "yes": { "type": "question", "target": "Q7" },
+                "no": { "type": "question", "target": "Q8" },
+                "undecided": { "type": "question", "target": "Q8" }
             }
         },
         "Q4": {
-            "text": "Тебе приваблюють суспільні події, захист справедливості, створення контенту або організація подорожей та подій?",
+            "text": "У груповій роботі чи шкільних проєктах ти частіше береш на себе роль лідера, який організовує інших, ніж роль виконавця?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q13"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q16"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q16"
-                }
+                "yes": { "type": "question", "target": "Q6" },
+                "no": { "type": "question", "target": "Q8" },
+                "undecided": { "type": "question", "target": "Q7" }
             }
         },
         "Q5": {
-            "text": "Спорт, рух та фізична активність — це невід’ємна частина твого життя, і ти хочеш тренувати інших?",
+            "text": "Тобі цікавіше створювати нові програми, сайти чи ігри, ніж аналізувати фінансові показники, бюджети та звіти?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "A7"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q6"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q6"
-                }
+                "yes": { "type": "question", "target": "Q9" },
+                "no": { "type": "question", "target": "Q10" },
+                "undecided": { "type": "question", "target": "Q10" }
             }
         },
         "Q6": {
-            "text": "Тобі більше до душі робота з дітьми (навчати, гратися, пояснювати нове), ніж вирішення дорослих соціальних чи психологічних проблем?",
+            "text": "Тебе більше приваблює світ бізнесу, управління проєктами та фінансами, ніж суспільна сфера, закони чи медіа?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q7"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q8"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q18"
-                }
+                "yes": { "type": "question", "target": "Q11" },
+                "no": { "type": "question", "target": "Q12" },
+                "undecided": { "type": "question", "target": "Q12" }
             }
         },
         "Q7": {
-            "text": "Тобі цікавіше працювати з найменшими (дошкільнятами через гру та творчість), ніж проводити уроки для школярів 1–4 класів?",
+            "text": "Тобі подобається навчати, виховувати або тренувати інших, передаючи їм свої знання та навички?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "A2"
-                },
-                "no": {
-                    "type": "specialty",
-                    "target": "A3"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "question", "target": "Q13" },
+                "no": { "type": "question", "target": "Q14" },
+                "undecided": { "type": "question", "target": "Q14" }
             }
         },
         "Q8": {
-            "text": "Ти готовий(а) підтримувати людей у складних життєвих ситуаціях, консультувати їх та захищати їхні права у громаді?",
+            "text": "Тобі комфортніше працювати за чіткими правилами, інструкціями та стандартами, ніж постійно імпровізувати й шукати нові враження?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "I10"
-                },
-                "no": {
-                    "type": "default",
-                    "target": "Invite"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "question", "target": "Q15" },
+                "no": { "type": "question", "target": "Q16" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q9": {
-            "text": "Тобі подобається брати відповідальність за команду, розподіляти завдання та бути лідером у групових проєктах?",
+            "text": "Чи готовий(а) ти годинами розбиратися в коді, алгоритмах та шукати помилки в логіці програм?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "D3"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q10"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q10"
-                }
+                "yes": { "type": "specialty", "target": "F2" },
+                "no": { "type": "question", "target": "Q10" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q10": {
-            "text": "Ти любиш точність, порядок у паперах, таблицях та документах більше, ніж ризиковані фінансові операції чи інвестиції?",
+            "text": "Тобі ближча скрупульозна точність у підрахунку доходів, витрат і податків компанії, ніж прогнозування інвестицій та банківських ризиків?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q11"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q12"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q12"
-                }
+                "yes": { "type": "specialty", "target": "D1" },
+                "no": { "type": "specialty", "target": "D2" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q11": {
-            "text": "Тобі цікавіше рахувати фінанси компанії, вести облік доходів і податків, ніж займатися організацією офісу та діловим листуванням?",
+            "text": "Ти бачиш себе керівником, який розподіляє завдання і веде команду до мети, а не фінансовим аналітиком?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "D1"
-                },
-                "no": {
-                    "type": "specialty",
-                    "target": "D6"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "specialty", "target": "D3" },
+                "no": { "type": "question", "target": "Q10" },
+                "undecided": { "type": "question", "target": "Q15" }
             }
         },
         "Q12": {
-            "text": "Тебе захоплює світ банків, інвестицій, страхування та управління великими грошовими потоками?",
+            "text": "Ти маєш загострене почуття справедливості й хочеш знати закони, щоб захищати правопорядок?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "D2"
-                },
-                "no": {
-                    "type": "default",
-                    "target": "Invite"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "question", "target": "Q17" },
+                "no": { "type": "question", "target": "Q14" },
+                "undecided": { "type": "question", "target": "Q14" }
             }
         },
         "Q13": {
-            "text": "Ти маєш загострене почуття справедливості, хочеш знати закони та готовий(а) стояти на варті правопорядку?",
+            "text": "Спорт, фізична активність та тренування — це твоя головна стихія, в якій ти хочеш розвиватися професійно?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "K9"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q14"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q14"
-                }
+                "yes": { "type": "specialty", "target": "A7" },
+                "no": { "type": "question", "target": "Q18" },
+                "undecided": { "type": "question", "target": "Q18" }
             }
         },
         "Q14": {
-            "text": "Тобі подобається писати тексти, знімати відео, брати інтерв’ю та бути в центрі інформаційних подій?",
+            "text": "Тобі цікавіше створювати медіаконтент (тексти, відео, новини) та бути в центрі інформаційних подій, ніж допомагати людям у складних життєвих ситуаціях?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "C7"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q15"
-                },
-                "undecided": {
-                    "type": "question",
-                    "target": "Q15"
-                }
+                "yes": { "type": "question", "target": "Q19" },
+                "no": { "type": "question", "target": "Q20" },
+                "undecided": { "type": "question", "target": "Q16" }
             }
         },
         "Q15": {
-            "text": "Ти мрієш організовувати подорожі, відкривати нові країни, створювати екскурсійні маршрути та працювати у сфері гостинності?",
+            "text": "Тобі подобається організовувати документообіг, планувати графік керівника та підтримувати порядок в офісі без складних бухгалтерських розрахунків?",
             "transitions": {
-                "yes": {
-                    "type": "specialty",
-                    "target": "J3"
-                },
-                "no": {
-                    "type": "default",
-                    "target": "Invite"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "specialty", "target": "D6" },
+                "no": { "type": "question", "target": "Q10" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q16": {
-            "text": "Чи важливо для тебе, щоб майбутня професія давала можливість постійно змінювати обстановку, спілкуватися з новими людьми та не сидіти в офісі?",
+            "text": "Ти мрієш про професію, пов'язану з подорожами, створенням туристичних маршрутів та індустрією гостинності?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q15"
-                },
-                "no": {
-                    "type": "default",
-                    "target": "Invite"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "question", "target": "Q21" },
+                "no": { "type": "question", "target": "Q19" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q17": {
-            "text": "На шкільних уроках тобі легше даються точні науки (математика, інформатика), ніж гуманітарні предмети?",
+            "text": "Чи готовий(а) ти до дисципліни, високої відповідальності та дій у критичних ситуаціях заради безпеки громадян?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q10"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q4"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "specialty", "target": "K9" },
+                "no": { "type": "question", "target": "Q20" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q18": {
-            "text": "У конфліктній ситуації ти частіше виступаєш як миротворець і психолог, ніж як суддя, що вимагає дотримання правил?",
+            "text": "Тобі легше та цікавіше знаходити підхід до малюків (дошкільнят) через гру й творчість, ніж проводити шкільні уроки для учнів 1–4 класів?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q8"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q13"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "question", "target": "Q22" },
+                "no": { "type": "specialty", "target": "A3" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q19": {
-            "text": "Тобі комфортніше працювати за чіткими інструкціями та стандартами, ніж постійно вигадувати щось нове з нуля?",
+            "text": "Ти любиш писати, знімати репортажі, брати інтерв'ю та перевіряти факти на достовірність?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q11"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q14"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "specialty", "target": "C7" },
+                "no": { "type": "question", "target": "Q21" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         },
         "Q20": {
-            "text": "Ти готовий(а) до публічних виступів та постійної роботи перед аудиторією (у класі, в кадрі чи перед командою)?",
+            "text": "Ти готовий(а) вислуховувати людей, надавати їм психологічну та соціальну підтримку, захищаючи інтереси вразливих груп?",
             "transitions": {
-                "yes": {
-                    "type": "question",
-                    "target": "Q7"
-                },
-                "no": {
-                    "type": "question",
-                    "target": "Q11"
-                },
-                "undecided": {
-                    "type": "default",
-                    "target": "Invite"
-                }
+                "yes": { "type": "specialty", "target": "I10" },
+                "no": { "type": "default", "target": "Invite" },
+                "undecided": { "type": "default", "target": "Invite" }
+            }
+        },
+        "Q21": {
+            "text": "Чи приносить тобі задоволення організація відпочинку для інших, спілкування з туристами та відкриття нових локацій?",
+            "transitions": {
+                "yes": { "type": "specialty", "target": "J3" },
+                "no": { "type": "default", "target": "Invite" },
+                "undecided": { "type": "default", "target": "Invite" }
+            }
+        },
+        "Q22": {
+            "text": "Чи вистачить тобі терпіння та креативності щодня допомагати маленьким дітям пізнавати світ і готуватися до школи?",
+            "transitions": {
+                "yes": { "type": "specialty", "target": "A2" },
+                "no": { "type": "specialty", "target": "A3" },
+                "undecided": { "type": "default", "target": "Invite" }
             }
         }
     }
@@ -413,104 +249,104 @@ const QUIZ_DATA = {
 // ЛОГІКА ДОДАТКУ
 // =========================================================================
 class CareerQuizApp {
-  constructor(data, containerSelector) {
-    this.data = data;
-    this.container = document.querySelector(containerSelector);
-    this.state = {
-      screen: 'welcome', // 'welcome' | 'question' | 'specialty' | 'default'
-      currentId: null
-    };
+    constructor(data, containerSelector) {
+        this.data = data;
+        this.container = document.querySelector(containerSelector);
+        this.state = {
+            screen: 'welcome', // 'welcome' | 'question' | 'specialty' | 'default'
+            currentId: null
+        };
 
-    this.init();
-  }
-
-  init() {
-    // Єдиний обробник кліків для всього контейнера (делегування подій)
-    this.container.addEventListener('click', (event) => {
-      const actionBtn = event.target.closest('[data-action]');
-      const answerBtn = event.target.closest('[data-answer]');
-
-      if (actionBtn) {
-        const action = actionBtn.dataset.action;
-        if (action === 'start' || action === 'restart') {
-          this.startQuiz();
-        }
-      }
-
-      if (answerBtn) {
-        this.handleAnswer(answerBtn.dataset.answer);
-      }
-    });
-
-    this.render();
-  }
-
-  startQuiz() {
-    this.state = {
-      screen: 'question',
-      currentId: this.data.entry_point
-    };
-    this.render();
-  }
-
-  handleAnswer(answerKey) {
-    const currentQuestion = this.data.questions[this.state.currentId];
-    if (!currentQuestion) return;
-
-    const transition = currentQuestion.transitions[answerKey];
-    if (!transition) return;
-
-    // Визначення наступного стану на основі типу переходу
-    this.state = {
-      screen: transition.type, // 'question', 'specialty' або 'default'
-      currentId: transition.target
-    };
-
-    this.render();
-  }
-
-  getTemplateClone(templateId) {
-    const template = document.getElementById(templateId);
-    return template.content.cloneNode(true);
-  }
-
-  render() {
-    this.container.innerHTML = '';
-    let fragment;
-
-    switch (this.state.screen) {
-      case 'welcome':
-        fragment = this.getTemplateClone('tpl-welcome');
-        break;
-
-      case 'question': {
-        const question = this.data.questions[this.state.currentId];
-        fragment = this.getTemplateClone('tpl-question');
-        fragment.querySelector('[data-field="question-id"]').textContent = this.state.currentId;
-        fragment.querySelector('[data-field="question-text"]').textContent = question.text;
-        break;
-      }
-
-      case 'specialty': {
-        const specialty = this.data.specialties[this.state.currentId];
-        fragment = this.getTemplateClone('tpl-specialty');
-        fragment.querySelector('[data-field="specialty-name"]').textContent = specialty.full_name;
-        fragment.querySelector('[data-field="specialty-description"]').textContent = specialty.description;
-        fragment.querySelector('[data-field="specialty-superpowers"]').textContent = specialty.superpowers;
-        break;
-      }
-
-      case 'default':
-      default:
-        fragment = this.getTemplateClone('tpl-default');
-        break;
+        this.init();
     }
 
-    this.container.appendChild(fragment);
-  }
+    init() {
+        // Єдиний обробник кліків для всього контейнера (делегування подій)
+        this.container.addEventListener('click', (event) => {
+            const actionBtn = event.target.closest('[data-action]');
+            const answerBtn = event.target.closest('[data-answer]');
+
+            if (actionBtn) {
+                const action = actionBtn.dataset.action;
+                if (action === 'start' || action === 'restart') {
+                    this.startQuiz();
+                }
+            }
+
+            if (answerBtn) {
+                this.handleAnswer(answerBtn.dataset.answer);
+            }
+        });
+
+        this.render();
+    }
+
+    startQuiz() {
+        this.state = {
+            screen: 'question',
+            currentId: this.data.entry_point
+        };
+        this.render();
+    }
+
+    handleAnswer(answerKey) {
+        const currentQuestion = this.data.questions[this.state.currentId];
+        if (!currentQuestion) return;
+
+        const transition = currentQuestion.transitions[answerKey];
+        if (!transition) return;
+
+        // Визначення наступного стану на основі типу переходу
+        this.state = {
+            screen: transition.type, // 'question', 'specialty' або 'default'
+            currentId: transition.target
+        };
+
+        this.render();
+    }
+
+    getTemplateClone(templateId) {
+        const template = document.getElementById(templateId);
+        return template.content.cloneNode(true);
+    }
+
+    render() {
+        this.container.innerHTML = '';
+        let fragment;
+
+        switch (this.state.screen) {
+            case 'welcome':
+                fragment = this.getTemplateClone('tpl-welcome');
+                break;
+
+            case 'question': {
+                const question = this.data.questions[this.state.currentId];
+                fragment = this.getTemplateClone('tpl-question');
+                fragment.querySelector('[data-field="question-id"]').textContent = this.state.currentId;
+                fragment.querySelector('[data-field="question-text"]').textContent = question.text;
+                break;
+            }
+
+            case 'specialty': {
+                const specialty = this.data.specialties[this.state.currentId];
+                fragment = this.getTemplateClone('tpl-specialty');
+                fragment.querySelector('[data-field="specialty-name"]').textContent = specialty.full_name;
+                fragment.querySelector('[data-field="specialty-description"]').textContent = specialty.description;
+                fragment.querySelector('[data-field="specialty-superpowers"]').textContent = specialty.superpowers;
+                break;
+            }
+
+            case 'default':
+            default:
+                fragment = this.getTemplateClone('tpl-default');
+                break;
+        }
+
+        this.container.appendChild(fragment);
+    }
 }
 
 // Запуск додатку після завантаження DOM
 document.addEventListener('DOMContentLoaded', () => {
-  new CareerQuizApp(QUIZ_DATA, '#app-container');
+    new CareerQuizApp(QUIZ_DATA, '#app-container');
 });
