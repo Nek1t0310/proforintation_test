@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профорієнтаційний тест — ЕПФК ЗНУ</title>
+  <!-- Bootstrap 5 CSS (можна легко замінити на будь-який інший CSS-фреймворк) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body class="bg-light d-flex align-items-center min-vh-100">
+
+  <main class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <!-- Контейнер, куди скрипт рендерить поточний слайд -->
+        <div id="app-container" class="card shadow-sm border-0 p-4 p-md-5"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ШАБЛОН 1: Вітальний екран -->
+  <template id="tpl-welcome">
+    <div class="text-center">
+      <h1 class="h3 mb-3">Обери свою спеціальність в ЕПФК ЗНУ</h1>
+      <p class="text-muted mb-4">
+        Дай відповідь на кілька запитань про свої інтереси та сильні сторони, 
+        щоб дізнатися, яка професія підходить тобі найкраще.
+      </p>
+      <button type="button" class="btn btn-primary btn-lg px-4" data-action="start">
+        Почати тестування
+      </button>
+    </div>
+  </template>
+
+  <!-- ШАБЛОН 2: Екран запитання -->
+  <template id="tpl-question">
+    <div>
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <span class="badge bg-secondary" data-field="question-id"></span>
+        <button type="button" class="btn btn-link btn-sm text-decoration-none p-0" data-action="restart">
+          Спочатку
+        </button>
+      </div>
+      
+      <h2 class="h4 mb-4" data-field="question-text"></h2>
+      
+      <div class="d-grid gap-2">
+        <button type="button" class="btn btn-outline-success btn-lg text-start" data-answer="yes">
+          Так
+        </button>
+        <button type="button" class="btn btn-outline-danger btn-lg text-start" data-answer="no">
+          Ні
+        </button>
+        <button type="button" class="btn btn-outline-secondary btn-lg text-start" data-answer="undecided">
+          Не визначився(лась)
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <!-- ШАБЛОН 3: Результат — Обрана спеціальність -->
+  <template id="tpl-specialty">
+    <div>
+      <span class="badge bg-success mb-2">Твоя рекомендована спеціальність</span>
+      <h2 class="h3 mb-3" data-field="specialty-name"></h2>
+      <p class="mb-3" data-field="specialty-description"></p>
+      
+      <div class="alert alert-primary mb-4">
+        <strong class="d-block mb-1">Твої «супер» можливості:</strong>
+        <span data-field="specialty-superpowers"></span>
+      </div>
+
+      <div class="d-flex gap-2">
+        <button type="button" class="btn btn-outline-primary" data-action="restart">
+          Пройти ще раз
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <!-- ШАБЛОН 4: Результат за замовчуванням (Профорієнтація) -->
+  <template id="tpl-default">
+    <div class="text-center">
+      <span class="badge bg-warning text-dark mb-2">Потрібна жива порада</span>
+      <h2 class="h4 mb-3">Схоже, у тебе різнобічні інтереси!</h2>
+      <p class="text-muted mb-4">
+        Щоб точно обрати майбутній фах, запрошуємо тебе на профорієнтаційну зустріч 
+        або індивідуальну консультацію з викладачами та студентами ЕПФК ЗНУ.
+      </p>
+      <div class="d-grid gap-2">
+        <a href="https://epkznu.com" target="_blank" class="btn btn-primary">
+          Записатися на профорієнтацію
+        </a>
+        <button type="button" class="btn btn-outline-secondary" data-action="restart">
+          Пройти тест знову
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <!-- Підключення логіки додатку -->
+  <script src="app.js"></script>
+</body>
+</html>
