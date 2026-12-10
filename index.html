@@ -3,31 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Профорієнтаційний тест — ЕПФК ЗНУ</title>
-  <!-- Bootstrap 5 CSS (можна легко замінити на будь-який інший CSS-фреймворк) -->
+  <title>Профорієнтаційний квест — ЕПФК ЗНУ</title>
+  <!-- Bootstrap 5 CSS (легко замінюється на будь-який інший фреймворк) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 </head>
 <body class="bg-light d-flex align-items-center min-vh-100">
 
-  <main class="container">
+  <main class="container py-4">
     <div class="row justify-content-center">
-      <div class="col-12 col-md-8 col-lg-6">
-        <!-- Контейнер, куди скрипт рендерить поточний слайд -->
+      <div class="col-12 col-md-9 col-lg-7">
+        <!-- Контейнер для рендерингу поточного слайду -->
         <div id="app-container" class="card shadow-sm border-0 p-4 p-md-5"></div>
       </div>
     </div>
   </main>
 
-  <!-- ШАБЛОН 1: Вітальний екран -->
+  <!-- ШАБЛОН 1: Вітальний екран (Старт квесту) -->
   <template id="tpl-welcome">
     <div class="text-center">
+      <span class="badge bg-primary mb-2">Інтерактивний квест</span>
       <h1 class="h3 mb-3">Обери свою спеціальність в ЕПФК ЗНУ</h1>
       <p class="text-muted mb-4">
-        Дай відповідь на кілька запитань про свої інтереси та сильні сторони, 
-        щоб дізнатися, яка професія підходить тобі найкраще.
+        Пройди короткий маршрут із 3–4 запитань про твої інтереси та сильні сторони, 
+        щоб відкрити професію, яка пасує саме тобі.
       </p>
       <button type="button" class="btn btn-primary btn-lg px-4" data-action="start">
-        Почати тестування
+        Почати маршрут
       </button>
     </div>
   </template>
@@ -36,32 +37,31 @@
   <template id="tpl-question">
     <div>
       <div class="d-flex justify-content-between align-items-center mb-3">
-        <span class="badge bg-secondary" data-field="question-id"></span>
+        <span class="badge bg-secondary" data-field="step-label">Крок 1</span>
         <button type="button" class="btn btn-link btn-sm text-decoration-none p-0" data-action="restart">
-          Спочатку
+          Почати спочатку
         </button>
       </div>
       
       <h2 class="h4 mb-4" data-field="question-text"></h2>
       
-      <div class="d-grid gap-2">
-        <button type="button" class="btn btn-outline-success btn-lg text-start" data-answer="yes">
-          Так
-        </button>
-        <button type="button" class="btn btn-outline-danger btn-lg text-start" data-answer="no">
-          Ні
-        </button>
-        <button type="button" class="btn btn-outline-secondary btn-lg text-start" data-answer="undecided">
-          Не визначився(лась)
-        </button>
-      </div>
+      <!-- Контейнер для динамічних варіантів відповідей -->
+      <div class="d-grid gap-3" data-field="options-container"></div>
     </div>
   </template>
 
-  <!-- ШАБЛОН 3: Результат — Обрана спеціальність -->
+  <!-- ШАБЛОН 2.1: Кнопка варіанту відповіді -->
+  <template id="tpl-option-btn">
+    <button type="button" class="btn btn-outline-primary btn-lg text-start p-3" data-option-index="">
+      <span class="fw-bold me-2" data-field="option-badge"></span>
+      <span data-field="option-label"></span>
+    </button>
+  </template>
+
+  <!-- ШАБЛОН 3: Фініш — Рекомендована спеціальність + фінальне запитання -->
   <template id="tpl-specialty">
     <div>
-      <span class="badge bg-success mb-2">Твоя рекомендована спеціальність</span>
+      <span class="badge bg-success mb-2">Фініш! Твоя рекомендована спеціальність</span>
       <h2 class="h3 mb-3" data-field="specialty-name"></h2>
       <p class="mb-3" data-field="specialty-description"></p>
       
@@ -70,31 +70,35 @@
         <span data-field="specialty-superpowers"></span>
       </div>
 
-      <div class="d-flex gap-2">
-        <button type="button" class="btn btn-outline-primary" data-action="restart">
-          Пройти ще раз
-        </button>
+      <hr class="my-4">
+
+      <!-- Обов'язкове фінальне запитання з документа -->
+      <div class="bg-light rounded p-3 p-md-4 text-center">
+        <h3 class="h5 mb-3">Чи хочеш дізнатися, де отримати освіту за цією спеціальністю?</h3>
+        <div class="d-flex flex-column flex-sm-row justify-content-center gap-2">
+          <a href="https://epkznu.com" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg px-4">
+            Так, перейти на сайт коледжу
+          </a>
+          <button type="button" class="btn btn-outline-secondary btn-lg px-4" data-action="gameover">
+            Ні
+          </button>
+        </div>
       </div>
     </div>
   </template>
 
-  <!-- ШАБЛОН 4: Результат за замовчуванням (Профорієнтація) -->
-  <template id="tpl-default">
-    <div class="text-center">
-      <span class="badge bg-warning text-dark mb-2">Потрібна жива порада</span>
-      <h2 class="h4 mb-3">Схоже, у тебе різнобічні інтереси!</h2>
+  <!-- ШАБЛОН 4: Екран Game Over -->
+  <template id="tpl-gameover">
+    <div class="text-center py-3">
+      <span class="badge bg-dark mb-2">Кінець гри</span>
+      <h2 class="h3 mb-3">Game Over</h2>
       <p class="text-muted mb-4">
-        Щоб точно обрати майбутній фах, запрошуємо тебе на профорієнтаційну зустріч 
-        або індивідуальну консультацію з викладачами та студентами ЕПФК ЗНУ.
+        Дякуємо за проходження профорієнтаційного маршруту! 
+        Якщо захочеш спробувати інший шлях або переглянути інші спеціальності — ти завжди можеш почати знову.
       </p>
-      <div class="d-grid gap-2">
-        <a href="https://epkznu.com" target="_blank" class="btn btn-primary">
-          Записатися на профорієнтацію
-        </a>
-        <button type="button" class="btn btn-outline-secondary" data-action="restart">
-          Пройти тест знову
-        </button>
-      </div>
+      <button type="button" class="btn btn-primary px-4" data-action="restart">
+        Пройти квест ще раз
+      </button>
     </div>
   </template>
 
