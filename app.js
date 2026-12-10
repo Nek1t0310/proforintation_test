@@ -2,351 +2,349 @@
 // PLACEHOLDER ДЛЯ JSON-ОБ'ЄКТУ (вставте сюди ваш згенерований JSON)
 // =========================================================================
 const QUIZ_DATA = {
-    "entry_point": "Q1",
-    "specialties": {
-        "F2": {
-            "full_name": "F2 Інженерія програмного забезпечення",
-            "description": "Створення вебсайтів, мобільних додатків, ігор та складних програмних систем із нуля.",
-            "superpowers": "Здатність перетворювати ідеї на робочий код, автоматизувати бізнес-процеси та будувати кар’єру в глобальних ІТ-компаніях."
-        },
-        "D1": {
-            "full_name": "D1 Облік і оподаткування",
-            "description": "Мистецтво фінансового контролю, аудиту, аналізу витрат і податкового планування компанії.",
-            "superpowers": "Бачити бізнес «наскрізь» через цифри, оптимізувати податки та рятувати компанії від фінансових помилок."
-        },
-        "D2": {
-            "full_name": "D2 Фінанси, банківська справа, страхування та фондовий ринок",
-            "description": "Управління грошовими потоками, інвестиціями, банківськими продуктами, кредитуванням та страхуванням.",
-            "superpowers": "Примножувати капітал, оцінювати фінансові ризики та керувати інвестиційними портфелями."
-        },
-        "D3": {
-            "full_name": "D3 Менеджмент",
-            "description": "Організація роботи команд, планування проєктів, ухвалення управлінських рішень та розвиток бізнесу.",
-            "superpowers": "Перетворювати хаос на чіткі бізнес-процеси, мотивувати людей і вести проєкти до прибутку."
-        },
-        "D6": {
-            "full_name": "D6 Секретарська та офісна справа",
-            "description": "Адміністрування сучасного офісу, ділове листування, документообіг та організаційна підтримка керівництва.",
-            "superpowers": "Тримати під контролем інформаційні потоки компанії, організовувати ділові зустрічі та бути «правою рукою» топменеджера."
-        },
-        "K9": {
-            "full_name": "K9 Правоохоронна діяльність",
-            "description": "Захист прав і свобод громадян, підтримання правопорядку, криміналістика та знання законів.",
-            "superpowers": "Відстоювати справедливість, розслідувати правопорушення та професійно діяти у критичних правових ситуаціях."
-        },
-        "C7": {
-            "full_name": "C7 Журналістика",
-            "description": "Створення новин, репортажів, відеоконтенту, робота в медіа, SMM та фактчекінг.",
-            "superpowers": "Впливати на громадську думку, знаходити ексклюзивні історії, розпізнавати фейки та тримати увагу аудиторії."
-        },
-        "J3": {
-            "full_name": "J3 Туризм та рекреація",
-            "description": "Організація подорожей, розробка туристичних маршрутів, готельно-ресторанний та рекреаційний сервіс.",
-            "superpowers": "Перетворювати мрії людей про ідеальний відпочинок на реальні маршрути та розвивати індустрію гостинності."
-        },
-        "A2": {
-            "full_name": "A2 Дошкільна освіта",
-            "description": "Розвиток, виховання та підготовка до школи дітей раннього та дошкільного віку за сучасними методиками.",
-            "superpowers": "Розкривати таланти малюків через гру, знаходити підхід до кожної дитини та закладати фундамент її особистості."
-        },
-        "A3": {
-            "full_name": "A3 Початкова освіта",
-            "description": "Навчання учнів 1–4 класів основам наук, критичному мисленню та командній роботі в Новій українській школі.",
-            "superpowers": "Бути першим наставником, який закохує дітей у навчання та допомагає їм повірити у власні сили."
-        },
-        "A7": {
-            "full_name": "A7 Фізична культура і спорт",
-            "description": "Спортивні тренування, фізична реабілітація, організація змагань та популяризація здорового способу життя.",
-            "superpowers": "Виховувати чемпіонів, допомагати людям підтримувати ідеальну форму та перемагати у змаганнях."
-        },
-        "I10": {
-            "full_name": "I10 Соціальна робота та консультування",
-            "description": "Психологічна, соціальна та правова підтримка людей у складних життєвих обставинах, волонтерські та громадські проєкти.",
-            "superpowers": "Бути опорою для тих, хто потребує допомоги, захищати інтереси вразливих груп і змінювати суспільство на краще."
-        }
+  "entry_point": "Q1",
+  "specialties": {
+    "F2": {
+      "full_name": "F2 Інженерія програмного забезпечення",
+      "description": "Створення вебсайтів, мобільних додатків, ігор та складних програмних систем із нуля.",
+      "superpowers": "Здатність перетворювати ідеї на робочий код, автоматизувати бізнес-процеси та будувати кар’єру в глобальних ІТ-компаніях."
     },
-    "questions": {
-        "Q1": {
-            "text": "Тобі легше даються точні науки, логічні задачі та робота з інформацією (математика, інформатика, таблиці), ніж гуманітарні предмети та творчість?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q2" },
-                "no": { "type": "question", "target": "Q3" },
-                "undecided": { "type": "question", "target": "Q4" }
-            }
-        },
-        "Q2": {
-            "text": "Тобі комфортніше працювати за комп'ютером зі складними системами чи даними наодинці, ніж постійно спілкуватися з клієнтами чи командою?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q5" },
-                "no": { "type": "question", "target": "Q6" },
-                "undecided": { "type": "question", "target": "Q6" }
-            }
-        },
-        "Q3": {
-            "text": "Ти отримуєш енергію від активного спілкування, роботи в колективі та взаємодії з людьми?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q7" },
-                "no": { "type": "question", "target": "Q8" },
-                "undecided": { "type": "question", "target": "Q8" }
-            }
-        },
-        "Q4": {
-            "text": "У груповій роботі чи шкільних проєктах ти частіше береш на себе роль лідера, який організовує інших, ніж роль виконавця?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q6" },
-                "no": { "type": "question", "target": "Q8" },
-                "undecided": { "type": "question", "target": "Q7" }
-            }
-        },
-        "Q5": {
-            "text": "Тобі цікавіше створювати нові програми, сайти чи ігри, ніж аналізувати фінансові показники, бюджети та звіти?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q9" },
-                "no": { "type": "question", "target": "Q10" },
-                "undecided": { "type": "question", "target": "Q10" }
-            }
-        },
-        "Q6": {
-            "text": "Тебе більше приваблює світ бізнесу, управління проєктами та фінансами, ніж суспільна сфера, закони чи медіа?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q11" },
-                "no": { "type": "question", "target": "Q12" },
-                "undecided": { "type": "question", "target": "Q12" }
-            }
-        },
-        "Q7": {
-            "text": "Тобі подобається навчати, виховувати або тренувати інших, передаючи їм свої знання та навички?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q13" },
-                "no": { "type": "question", "target": "Q14" },
-                "undecided": { "type": "question", "target": "Q14" }
-            }
-        },
-        "Q8": {
-            "text": "Тобі комфортніше працювати за чіткими правилами, інструкціями та стандартами, ніж постійно імпровізувати й шукати нові враження?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q15" },
-                "no": { "type": "question", "target": "Q16" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q9": {
-            "text": "Чи готовий(а) ти годинами розбиратися в коді, алгоритмах та шукати помилки в логіці програм?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "F2" },
-                "no": { "type": "question", "target": "Q10" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q10": {
-            "text": "Тобі ближча скрупульозна точність у підрахунку доходів, витрат і податків компанії, ніж прогнозування інвестицій та банківських ризиків?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "D1" },
-                "no": { "type": "specialty", "target": "D2" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q11": {
-            "text": "Ти бачиш себе керівником, який розподіляє завдання і веде команду до мети, а не фінансовим аналітиком?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "D3" },
-                "no": { "type": "question", "target": "Q10" },
-                "undecided": { "type": "question", "target": "Q15" }
-            }
-        },
-        "Q12": {
-            "text": "Ти маєш загострене почуття справедливості й хочеш знати закони, щоб захищати правопорядок?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q17" },
-                "no": { "type": "question", "target": "Q14" },
-                "undecided": { "type": "question", "target": "Q14" }
-            }
-        },
-        "Q13": {
-            "text": "Спорт, фізична активність та тренування — це твоя головна стихія, в якій ти хочеш розвиватися професійно?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "A7" },
-                "no": { "type": "question", "target": "Q18" },
-                "undecided": { "type": "question", "target": "Q18" }
-            }
-        },
-        "Q14": {
-            "text": "Тобі цікавіше створювати медіаконтент (тексти, відео, новини) та бути в центрі інформаційних подій, ніж допомагати людям у складних життєвих ситуаціях?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q19" },
-                "no": { "type": "question", "target": "Q20" },
-                "undecided": { "type": "question", "target": "Q16" }
-            }
-        },
-        "Q15": {
-            "text": "Тобі подобається організовувати документообіг, планувати графік керівника та підтримувати порядок в офісі без складних бухгалтерських розрахунків?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "D6" },
-                "no": { "type": "question", "target": "Q10" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q16": {
-            "text": "Ти мрієш про професію, пов'язану з подорожами, створенням туристичних маршрутів та індустрією гостинності?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q21" },
-                "no": { "type": "question", "target": "Q19" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q17": {
-            "text": "Чи готовий(а) ти до дисципліни, високої відповідальності та дій у критичних ситуаціях заради безпеки громадян?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "K9" },
-                "no": { "type": "question", "target": "Q20" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q18": {
-            "text": "Тобі легше та цікавіше знаходити підхід до малюків (дошкільнят) через гру й творчість, ніж проводити шкільні уроки для учнів 1–4 класів?",
-            "transitions": {
-                "yes": { "type": "question", "target": "Q22" },
-                "no": { "type": "specialty", "target": "A3" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q19": {
-            "text": "Ти любиш писати, знімати репортажі, брати інтерв'ю та перевіряти факти на достовірність?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "C7" },
-                "no": { "type": "question", "target": "Q21" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q20": {
-            "text": "Ти готовий(а) вислуховувати людей, надавати їм психологічну та соціальну підтримку, захищаючи інтереси вразливих груп?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "I10" },
-                "no": { "type": "default", "target": "Invite" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q21": {
-            "text": "Чи приносить тобі задоволення організація відпочинку для інших, спілкування з туристами та відкриття нових локацій?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "J3" },
-                "no": { "type": "default", "target": "Invite" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        },
-        "Q22": {
-            "text": "Чи вистачить тобі терпіння та креативності щодня допомагати маленьким дітям пізнавати світ і готуватися до школи?",
-            "transitions": {
-                "yes": { "type": "specialty", "target": "A2" },
-                "no": { "type": "specialty", "target": "A3" },
-                "undecided": { "type": "default", "target": "Invite" }
-            }
-        }
+    "D1": {
+      "full_name": "D1 Облік і оподаткування",
+      "description": "Мистецтво фінансового контролю, аудиту, балансів, аналізу витрат і податкової звітності компанії.",
+      "superpowers": "Бачити бізнес «наскрізь» через цифри, оптимізувати податки та рятувати компанії від фінансових помилок."
+    },
+    "D2": {
+      "full_name": "D2 Фінанси, банківська справа, страхування та фондовий ринок",
+      "description": "Управління грошовими потоками, інвестиціями, банківськими продуктами, кредитуванням та страхуванням.",
+      "superpowers": "Примножувати капітал, оцінювати фінансові ризики та керувати інвестиційними портфелями."
+    },
+    "D3": {
+      "full_name": "D3 Менеджмент",
+      "description": "Організація роботи команд, планування проєктів, ухвалення управлінських рішень та розвиток бізнесу.",
+      "superpowers": "Перетворювати хаос на чіткі бізнес-процеси, мотивувати людей і вести проєкти до прибутку."
+    },
+    "D6": {
+      "full_name": "D6 Секретарська та офісна справа",
+      "description": "Адміністрування сучасного офісу, ділове листування, документообіг та організаційна підтримка керівництва.",
+      "superpowers": "Тримати під контролем інформаційні потоки компанії, організовувати ділові зустрічі та бути «правою рукою» топменеджера."
+    },
+    "K9": {
+      "full_name": "K9 Правоохоронна діяльність",
+      "description": "Захист прав і свобод громадян, підтримання правопорядку, криміналістика та знання законів.",
+      "superpowers": "Відстоювати справедливість, розслідувати правопорушення та професійно діяти у критичних правових ситуаціях."
+    },
+    "C7": {
+      "full_name": "C7 Журналістика",
+      "description": "Створення новин, репортажів, відеоконтенту, робота в медіа, SMM та фактчекінг.",
+      "superpowers": "Впливати на громадську думку, знаходити ексклюзивні історії, розпізнавати фейки та тримати увагу аудиторії."
+    },
+    "J3": {
+      "full_name": "J3 Туризм і рекреація",
+      "description": "Організація подорожей, розробка туристичних маршрутів, готельно-ресторанний та рекреаційний сервіс.",
+      "superpowers": "Перетворювати мрії людей про ідеальний відпочинок на реальні маршрути та розвивати індустрію гостинності."
+    },
+    "A2_A3": {
+      "full_name": "A2 / A3 Дошкільна та початкова освіта",
+      "description": "Розвиток, виховання та навчання дітей дошкільного й молодшого шкільного віку за сучасними методиками Нової української школи.",
+      "superpowers": "Розкривати таланти дітей через гру та творчість, бути першим наставником і закладати фундамент їхньої особистості."
+    },
+    "A7": {
+      "full_name": "A7 Фізична культура і спорт",
+      "description": "Спортивні тренування, фізична реабілітація, організація змагань та популяризація здорового способу життя.",
+      "superpowers": "Виховувати чемпіонів, допомагати людям підтримувати ідеальну форму та перемагати у змаганнях."
+    },
+    "I10": {
+      "full_name": "I10 Соціальна робота, соціальна педагогіка, соціальна адвокація",
+      "description": "Психологічна, соціальна та правова підтримка людей у складних життєвих обставинах, волонтерські та громадські проєкти.",
+      "superpowers": "Бути опорою для тих, хто потребує допомоги, захищати інтереси вразливих груп і змінювати суспільство на краще."
     }
+  },
+  "questions": {
+    "Q1": {
+      "text": "Що тебе більше заряджає під час командного проєкту чи активного дня?",
+      "options": [
+        {
+          "id": "A",
+          "label": "Спілкування з людьми, рух, події, створення історій або допомога іншим",
+          "transition": { "type": "question", "target": "Q2A" }
+        },
+        {
+          "id": "B",
+          "label": "Порядок, аналіз, технології, планування бюджету або чіткі правила",
+          "transition": { "type": "question", "target": "Q2B" }
+        }
+      ]
+    },
+    "Q2A": {
+      "text": "Де ти почуваєшся більш природно?",
+      "options": [
+        {
+          "id": "A1",
+          "label": "У постійному русі, поїздках, на тренуваннях або в центрі подій",
+          "transition": { "type": "question", "target": "Q3A1" }
+        },
+        {
+          "id": "A2",
+          "label": "У близькому спілкуванні, навчанні, підтримці людей та розв'язанні життєвих ситуацій",
+          "transition": { "type": "question", "target": "Q3A2" }
+        }
+      ]
+    },
+    "Q3A1": {
+      "text": "Що тобі ближче під час великого заходу чи подорожі?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Бути безпосередньо в дії — тренуватися, організовувати маршрути чи вести групу",
+          "transition": { "type": "question", "target": "Q4A1" }
+        },
+        {
+          "id": "2",
+          "label": "Знімати репортаж, брати інтерв'ю та розповідати про це світу",
+          "transition": { "type": "specialty", "target": "C7" }
+        }
+      ]
+    },
+    "Q4A1": {
+      "text": "Який формат активності ти обереш на вихідні?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Спортивні змагання, тренування, робота над витривалістю та фізичною формою",
+          "transition": { "type": "specialty", "target": "A7" }
+        },
+        {
+          "id": "2",
+          "label": "Нові міста, екскурсії, організація відпочинку та туристичних маршрутів",
+          "transition": { "type": "specialty", "target": "J3" }
+        }
+      ]
+    },
+    "Q3A2": {
+      "text": "Кому ти найперше хочеш допомагати розвиватися та долати труднощі?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Дітям — навчати їх першим крокам у знаннях, грі та пізнанні світу",
+          "transition": { "type": "specialty", "target": "A2_A3" }
+        },
+        {
+          "id": "2",
+          "label": "Людям різного віку, які опинилися у складних життєвих обставинах і потребують підтримки та захисту прав",
+          "transition": { "type": "specialty", "target": "I10" }
+        }
+      ]
+    },
+    "Q2B": {
+      "text": "З чим тобі цікавіше працювати?",
+      "options": [
+        {
+          "id": "B1",
+          "label": "Із кодом, цифровими продуктами або чіткими законами та безпекою",
+          "transition": { "type": "question", "target": "Q3B1" }
+        },
+        {
+          "id": "B2",
+          "label": "Із фінансами, документами, бізнес-процесами та керуванням проєктами",
+          "transition": { "type": "question", "target": "Q3B2" }
+        }
+      ]
+    },
+    "Q3B1": {
+      "text": "Яка задача здається тобі крутішою?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Написати програму, додаток або автоматизувати складний процес за допомогою коду",
+          "transition": { "type": "specialty", "target": "F2" }
+        },
+        {
+          "id": "2",
+          "label": "Стежити за дотриманням закону, захищати правопорядок і діяти у відповідальних ситуаціях",
+          "transition": { "type": "specialty", "target": "K9" }
+        }
+      ]
+    },
+    "Q3B2": {
+      "text": "Яка роль в офісі чи компанії тобі найбільше пасує?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Керувати командою, ухвалювати рішення або тримати під контролем усю роботу офісу",
+          "transition": { "type": "question", "target": "Q4B1" }
+        },
+        {
+          "id": "2",
+          "label": "Працювати з грошима, розрахунками, інвестиціями чи податками",
+          "transition": { "type": "question", "target": "Q4B2" }
+        }
+      ]
+    },
+    "Q4B1": {
+      "text": "Що тобі дається легше?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Ставити цілі для команди, мотивувати людей і розвивати бізнес-проєкт",
+          "transition": { "type": "specialty", "target": "D3" }
+        },
+        {
+          "id": "2",
+          "label": "Ідеально організовувати графік, ділове листування, документообіг і комунікацію керівництва",
+          "transition": { "type": "specialty", "target": "D6" }
+        }
+      ]
+    },
+    "Q4B2": {
+      "text": "Що у світі грошей приваблює більше?",
+      "options": [
+        {
+          "id": "1",
+          "label": "Точність у кожній цифрі, аудит, баланси та податкова звітність",
+          "transition": { "type": "specialty", "target": "D1" }
+        },
+        {
+          "id": "2",
+          "label": "Банківська сфера, управління капіталом, страхування та інвестиційні ринки",
+          "transition": { "type": "specialty", "target": "D2" }
+        }
+      ]
+    }
+  }
 };
+
 
 // =========================================================================
 // ЛОГІКА ДОДАТКУ
 // =========================================================================
 class CareerQuizApp {
-    constructor(data, containerSelector) {
-        this.data = data;
-        this.container = document.querySelector(containerSelector);
-        this.state = {
-            screen: 'welcome', // 'welcome' | 'question' | 'specialty' | 'default'
-            currentId: null
-        };
+  constructor(data, containerSelector) {
+    this.data = data;
+    this.container = document.querySelector(containerSelector);
+    this.state = {
+      screen: 'welcome', // 'welcome' | 'question' | 'specialty' | 'gameover'
+      currentId: null,
+      step: 0
+    };
 
-        this.init();
-    }
+    this.init();
+  }
 
-    init() {
-        // Єдиний обробник кліків для всього контейнера (делегування подій)
-        this.container.addEventListener('click', (event) => {
-            const actionBtn = event.target.closest('[data-action]');
-            const answerBtn = event.target.closest('[data-answer]');
+  init() {
+    this.container.addEventListener('click', (event) => {
+      const actionBtn = event.target.closest('[data-action]');
+      const optionBtn = event.target.closest('[data-option-index]');
 
-            if (actionBtn) {
-                const action = actionBtn.dataset.action;
-                if (action === 'start' || action === 'restart') {
-                    this.startQuiz();
-                }
-            }
-
-            if (answerBtn) {
-                this.handleAnswer(answerBtn.dataset.answer);
-            }
-        });
-
-        this.render();
-    }
-
-    startQuiz() {
-        this.state = {
-            screen: 'question',
-            currentId: this.data.entry_point
-        };
-        this.render();
-    }
-
-    handleAnswer(answerKey) {
-        const currentQuestion = this.data.questions[this.state.currentId];
-        if (!currentQuestion) return;
-
-        const transition = currentQuestion.transitions[answerKey];
-        if (!transition) return;
-
-        // Визначення наступного стану на основі типу переходу
-        this.state = {
-            screen: transition.type, // 'question', 'specialty' або 'default'
-            currentId: transition.target
-        };
-
-        this.render();
-    }
-
-    getTemplateClone(templateId) {
-        const template = document.getElementById(templateId);
-        return template.content.cloneNode(true);
-    }
-
-    render() {
-        this.container.innerHTML = '';
-        let fragment;
-
-        switch (this.state.screen) {
-            case 'welcome':
-                fragment = this.getTemplateClone('tpl-welcome');
-                break;
-
-            case 'question': {
-                const question = this.data.questions[this.state.currentId];
-                fragment = this.getTemplateClone('tpl-question');
-                fragment.querySelector('[data-field="question-id"]').textContent = this.state.currentId;
-                fragment.querySelector('[data-field="question-text"]').textContent = question.text;
-                break;
-            }
-
-            case 'specialty': {
-                const specialty = this.data.specialties[this.state.currentId];
-                fragment = this.getTemplateClone('tpl-specialty');
-                fragment.querySelector('[data-field="specialty-name"]').textContent = specialty.full_name;
-                fragment.querySelector('[data-field="specialty-description"]').textContent = specialty.description;
-                fragment.querySelector('[data-field="specialty-superpowers"]').textContent = specialty.superpowers;
-                break;
-            }
-
-            case 'default':
-            default:
-                fragment = this.getTemplateClone('tpl-default');
-                break;
+      if (actionBtn) {
+        const action = actionBtn.dataset.action;
+        if (action === 'start' || action === 'restart') {
+          this.startQuiz();
+        } else if (action === 'gameover') {
+          this.showGameOver();
         }
+      }
 
-        this.container.appendChild(fragment);
+      if (optionBtn) {
+        const optionIndex = Number(optionBtn.dataset.optionIndex);
+        this.handleOptionSelect(optionIndex);
+      }
+    });
+
+    this.render();
+  }
+
+  startQuiz() {
+    this.state = {
+      screen: 'question',
+      currentId: this.data.entry_point,
+      step: 1
+    };
+    this.render();
+  }
+
+  showGameOver() {
+    this.state = {
+      screen: 'gameover',
+      currentId: null,
+      step: this.state.step
+    };
+    this.render();
+  }
+
+  handleOptionSelect(optionIndex) {
+    const currentQuestion = this.data.questions[this.state.currentId];
+    if (!currentQuestion || !currentQuestion.options) return;
+
+    const selectedOption = currentQuestion.options[optionIndex];
+    if (!selectedOption || !selectedOption.transition) return;
+
+    const { type, target } = selectedOption.transition;
+
+    this.state = {
+      screen: type, // 'question' або 'specialty'
+      currentId: target,
+      step: type === 'question' ? this.state.step + 1 : this.state.step
+    };
+
+    this.render();
+  }
+
+  getTemplateClone(templateId) {
+    const template = document.getElementById(templateId);
+    return template.content.cloneNode(true);
+  }
+
+  render() {
+    this.container.innerHTML = '';
+    let fragment;
+
+    switch (this.state.screen) {
+      case 'welcome':
+        fragment = this.getTemplateClone('tpl-welcome');
+        break;
+
+      case 'question': {
+        const question = this.data.questions[this.state.currentId];
+        fragment = this.getTemplateClone('tpl-question');
+        
+        fragment.querySelector('[data-field="step-label"]').textContent = `Крок ${this.state.step}`;
+        fragment.querySelector('[data-field="question-text"]').textContent = question.text;
+
+        const optionsContainer = fragment.querySelector('[data-field="options-container"]');
+        question.options.forEach((option, index) => {
+          const btnFragment = this.getTemplateClone('tpl-option-btn');
+          const btnElement = btnFragment.querySelector('button');
+          
+          btnElement.dataset.optionIndex = index;
+          btnFragment.querySelector('[data-field="option-badge"]').textContent = `${option.id}.`;
+          btnFragment.querySelector('[data-field="option-label"]').textContent = option.label;
+          
+          optionsContainer.appendChild(btnFragment);
+        });
+        break;
+      }
+
+      case 'specialty': {
+        const specialty = this.data.specialties[this.state.currentId];
+        fragment = this.getTemplateClone('tpl-specialty');
+        
+        fragment.querySelector('[data-field="specialty-name"]').textContent = specialty.full_name;
+        fragment.querySelector('[data-field="specialty-description"]').textContent = specialty.description;
+        fragment.querySelector('[data-field="specialty-superpowers"]').textContent = specialty.superpowers;
+        break;
+      }
+
+      case 'gameover':
+      default:
+        fragment = this.getTemplateClone('tpl-gameover');
+        break;
     }
+
+    this.container.appendChild(fragment);
+  }
 }
 
-// Запуск додатку після завантаження DOM
 document.addEventListener('DOMContentLoaded', () => {
-    new CareerQuizApp(QUIZ_DATA, '#app-container');
+  new CareerQuizApp(QUIZ_DATA, '#app-container');
 });
